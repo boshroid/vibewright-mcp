@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.boshroid/vibewright-mcp",
+  "title": "VibeWright public records",
+  "description": "Ask an AI assistant about US data center projects, hearings and large-load utility tariffs, electric rates, Washington contractor licences, nonprofit Form 990 figures, H-1B offered wages and local business counts. Every answer cites the public record it came from. Hosted connector or local install.",
+  "websiteUrl": "https://vibe-wright.com/connector",
+  "repository": {
+    "url": "https://github.com/boshroid/vibewright-mcp",
+    "source": "github"
+  },
+  "version": "0.4.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "vibewright-mcp",
+      "version": "0.3.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "VIBEWRIGHT_API_KEY",
+          "description": "Optional and not needed today: every tool is free and keyless (25 rows per call). Reserved for paid bulk access later.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

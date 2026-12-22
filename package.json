@@ -1,0 +1,60 @@
+{
+  "name": "vibewright-mcp",
+  "version": "0.4.0",
+  "description": "Hosted connector (no install, paste one URL into Claude or ChatGPT) or run it locally. Open-source (MIT) MCP server for VibeWright public-records data: US data center projects, large-load utility tariffs and hearings, electric utility rate cards, contractor licences (business entities), nonprofits (Form 990 / T3010), H-1B offered wages, local business counts, GPU power cost and supplier exposure to SEC 8-K distress filings. Free, no key, every row with its source and as-of date.",
+  "mcpName": "io.github.boshroid/vibewright-mcp",
+  "type": "module",
+  "main": "./src/index.js",
+  "bin": {
+    "vibewright-mcp": "src/cli.js"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test test/offline.test.js",
+    "smoke": "node test/smoke-live.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "public-records",
+    "open-data",
+    "data-centers",
+    "utility-tariffs",
+    "large-load",
+    "utility-rates",
+    "electricity-rates",
+    "contractor-license",
+    "nonprofits",
+    "form-990",
+    "h1b",
+    "wages",
+    "county-business-patterns",
+    "gpu",
+    "hosted-mcp",
+    "remote-mcp",
+    "oauth"
+  ],
+  "author": "VibeWright <ross@vibe-wright.com>",
+  "license": "MIT",
+  "homepage": "https://vibe-wright.com/connector",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/boshroid/vibewright-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/boshroid/vibewright/issues"
+  }
+}
